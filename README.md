@@ -8,7 +8,7 @@ This repository is for our branching and merge conflict activity.
 |Clive P. Malinao         | Student A  | [cpmalinao30-lang](https://github.com/cpmalinao30-lang) |
 |Melrae Miguel P. Moleno  | Student B  | [MiguelTheAuraFarmer](https://github.com/MiguelTheAuraFarmer) |
 ## Contact
-Ask us questions through the Issues tab.
+Ask us questions through the Issues tab
 
 ## Learning Goals
 We want to learn;
