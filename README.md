@@ -1,4 +1,4 @@
-# MNM-readme
+# MNM
 
 # about
 This repository is for our branching and merge conflict activity.
